@@ -60,10 +60,18 @@
     },
     {
       "label": "最後查核",
-      "value": "2026-12-03"
+      "value": "2026-12-12"
     }
   ],
   "events": [
+    {
+      "status": "WATCH",
+      "title": "[自動偵測] USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+      "date": "2026-12-11",
+      "summary": "USTR Press Releases 發現新的官方文件；關鍵字：section 301。目前先標記 WATCH，需進一步核對 HTS / Chapter 99 / effective date / filing impact。",
+      "detail": "自動監控分類：POLICY。這是官方來源的新文件偵測，不是自動法律結論。若文件涉及 CF 的 Window Blinds/Shades、Throw/Blanket、China COO、Section 122/232/301、Forced Labor、Chapter 99 或 entry filing，再進行人工/模型深度解析。",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and"
+    },
     {
       "status": "WATCH",
       "title": "[自動偵測] Notice of Determination and Request for Comments Concerning Proposed Action in the Section 301 Investigation of Acts, Policies, and Practices of Bangladesh Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
@@ -377,6 +385,7 @@
       "4eb47e75e6fa11cf9b91",
       "4f1fde53882606e504ab",
       "51e60c0f9dc952739bdc",
+      "60ca6a1b3da64331af22",
       "6db741faa077bf2b108d",
       "70fbab717cc7691c5d84",
       "8c53a0345a7fc7143183",
@@ -392,7 +401,7 @@
       "e063276c34e7b15cef5c",
       "fd10c584d3c4b6aa2fa4"
     ],
-    "last_scan_utc": "2026-12-03T18:49:22+00:00",
+    "last_scan_utc": "2026-12-12T08:46:11+00:00",
     "source_errors": []
   },
   "review": {
