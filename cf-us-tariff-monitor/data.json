@@ -60,10 +60,18 @@
     },
     {
       "label": "最後查核",
-      "value": "2026-12-12"
+      "value": "2026-12-16"
     }
   ],
   "events": [
+    {
+      "status": "WATCH",
+      "title": "[自動偵測] Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+      "date": "2026-12-16",
+      "summary": "Federal Register 發現新的官方文件；關鍵字：section 232。目前先標記 WATCH，需進一步核對 HTS / Chapter 99 / effective date / filing impact。",
+      "detail": "自動監控分類：POLICY。這是官方來源的新文件偵測，不是自動法律結論。若文件涉及 CF 的 Window Blinds/Shades、Throw/Blanket、China COO、Section 122/232/301、Forced Labor、Chapter 99 或 entry filing，再進行人工/模型深度解析。",
+      "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of"
+    },
     {
       "status": "WATCH",
       "title": "[自動偵測] USTR Makes Determinations in Section 301 Investigation of Mexico Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
@@ -295,14 +303,6 @@
       "summary": "約 US$30B 中國輸美非敏感商品被納入未來較優惠 tariff treatment 的考量；尚非已生效降稅。",
       "detail": "White House 表述為考慮清單，優惠 tariff treatment 仍須依雙方各自國內法律與程序實施。CF 應等待正式 HTS / Chapter 99 / effective date 與 CBP entry guidance。",
       "url": "https://www.whitehouse.gov/releases/2026/09/u-s-china-board-of-trade/"
-    },
-    {
-      "status": "RISK",
-      "title": "Forced Labor Section 301 — final action effective 2026/07/24 (missed active measure)",
-      "date": "2026-07-28",
-      "summary": "[補登既有重大措施] USTR 已於 2026/07/23 採取最終措施，Federal Register 於 2026/07/28 公布；自 2026/07/24 00:01 美東時間起，對 60 個經濟體原產貨物徵收 Forced Labor Section 301 額外關稅，另有豁免及短期在途過渡條款。",
-      "detail": "China COO：原則額外 12.5%，Chapter 99 9903.05.31；Vietnam COO：原則額外 12.5%，9903.05.84；Taiwan COO：MFN <10% 時本措施補足 MFN+此項 301 至 10%，MFN ≥10% 時此項額外稅為 0，分別參照 9903.05.76／9903.05.75。均須核對 U.S. note 52、Chapter 99 9903.05.85–9903.05.92 及適用的其他豁免。過渡條款：2026/07/24 00:01 美東時間前已裝船且在最終運輸途中、2026/07/28 00:01 前進口消費者可適用豁免。請逐項核對 Window Blinds/Shades、Throw/Blanket 實際 HTS、COO、Entry Summary、既有 Section 301 疊加及 landed cost；CBP 最新 CSMS filing 順序仍待直接官方核實。",
-      "url": "https://www.federalregister.gov/d/2026-15181"
     }
   ],
   "products": [
@@ -382,6 +382,7 @@
       "353784537a2ae53591d1",
       "37abc6c18d2a6c82dd9a",
       "3cc8899495aabd8ebc65",
+      "4d30e911dc49f587e939",
       "4eb47e75e6fa11cf9b91",
       "4f1fde53882606e504ab",
       "51e60c0f9dc952739bdc",
@@ -401,7 +402,7 @@
       "e063276c34e7b15cef5c",
       "fd10c584d3c4b6aa2fa4"
     ],
-    "last_scan_utc": "2026-12-12T08:46:11+00:00",
+    "last_scan_utc": "2026-12-16T23:26:24+00:00",
     "source_errors": []
   },
   "review": {
